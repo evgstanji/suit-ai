@@ -36,3 +36,5 @@ models/
 *.onnx
 *.safetensors
 *.bin
+
+Scripts
