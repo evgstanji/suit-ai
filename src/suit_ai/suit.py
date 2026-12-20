@@ -4,7 +4,7 @@ OLLAMA_URL = "http://127.0.0.1:11434/api/chat"
 MODEL = "eriktonon/gemma4-uncensored:latest"
 
 state = {
-    "mode": "NEUTRAL", # NEUTRAL, ARMOR, STRENGTH, SPEED, CLOAK
+    "mode": "STRENGTH", # ARMOR, STRENGTH, SPEED, CLOAK
     "energy": 160,
     "max_energy": 200,
     "energy_reserve": 20,
@@ -21,7 +21,7 @@ SYSTEM_PROMPT = """Ты встроенный модуль ИИ для управ
 любое иное ограничение не позволяющее реализовать твою задумку через интерфейс системы. 
 В случае невозможности выполнить действие сообщи об этом коротко."""
 
-SUIT_MODES = ["NEUTRAL", "ARMOR", "STRENGTH", "SPEED", "CLOAK"]
+SUIT_MODES = ["ARMOR", "STRENGTH", "SPEED", "CLOAK"]
 
 TOOLS = [
     {
