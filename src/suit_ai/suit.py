@@ -177,7 +177,6 @@ while True:
     
     messages.append({"role": "user", "content": user_input})
     reply = ask_llm(messages)
-    print(f"\nGot reply from LLM: {reply}")
     messages.append(reply)
     
     for call in reply.get("tool_calls", []):
