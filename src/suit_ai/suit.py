@@ -1,13 +1,23 @@
 import time
 from collections.abc import Callable
+from typing import TypedDict
 
 import httpx
 
 OLLAMA_URL = "http://127.0.0.1:11434/api/chat"
 MODEL = "eriktonon/gemma4-uncensored:latest"
 
-state = {
-    "mode": "STRENGTH", # ARMOR, STRENGTH, SPEED, CLOAK
+
+class SuitState(TypedDict):
+    mode: str
+    energy: int
+    max_energy: int
+    energy_reserve: int
+    quiet_mode: bool
+
+
+state: SuitState = {
+    "mode": "STRENGTH",  # ARMOR, STRENGTH, SPEED, CLOAK
     "energy": 160,
     "max_energy": 200,
     "energy_reserve": 20,
@@ -38,12 +48,12 @@ TOOLS = [
                     "mode": {
                         "type": "string",
                         "enum": SUIT_MODES,
-                        "description": "The mode to set the suit to"
+                        "description": "The mode to set the suit to",
                     }
                 },
-                "required": ["mode"]
-            }
-        }
+                "required": ["mode"],
+            },
+        },
     },
     {
         "type": "function",
@@ -57,12 +67,12 @@ TOOLS = [
                         "type": "integer",
                         "minimum": 0,
                         "maximum": 100,
-                        "description": "The percentage of energy to reserve"
+                        "description": "The percentage of energy to reserve",
                     }
                 },
-                "required": ["percent"]
-            }
-        }
+                "required": ["percent"],
+            },
+        },
     },
     {
         "type": "function",
@@ -72,55 +82,59 @@ TOOLS = [
             "parameters": {
                 "type": "object",
                 "properties": {},
-            }
-        }
-    }
+            },
+        },
+    },
 ]
+
 
 def set_suit_mode(mode: str) -> str:
     """Sets the mode of the suit.
 
     Args:
         mode (str): The mode to set the suit to
-    
+
     Returns:
         str: A message indicating the new mode of the suit
     """
     if mode not in SUIT_MODES:
         return f"[ERROR] Invalid mode: {mode}. Valid modes are: {', '.join(SUIT_MODES)}"
-    
+
     state["mode"] = mode
     return f"Suit mode set to {mode}"
+
 
 def set_energy_reserve(percent: int) -> str:
     """Sets the energy reserve of the suit from 0 to 100.
 
     Args:
         percent (int): The percentage of energy to reserve
-    
+
     Returns:
         str: A message indicating the new energy reserve of the suit
     """
-    
+
     if percent < 0 or percent > 100:
         return "[ERROR] Energy reserve must be between 0 and 100 percent"
-    
+
     state["energy_reserve"] = percent
     return f"Energy reserve set to {percent}%"
 
+
 def collect_suit_context() -> str:
     return f"""
-Suit mode: {state['mode']}; 
-current energy: {state['energy']} units or {state['energy'] / state['max_energy'] * 100}%; 
-energy reserve: {state['energy_reserve']}%; 
-max energy: {state['max_energy']} units;
-quite mode: {state['quiet_mode']};
+Suit mode: {state["mode"]}; 
+current energy: {state["energy"]} units or {state["energy"] / state["max_energy"] * 100}%; 
+energy reserve: {state["energy_reserve"]}%; 
+max energy: {state["max_energy"]} units;
+quite mode: {state["quiet_mode"]};
 """
+
 
 FUNCTIONS: dict[str, Callable[..., str]] = {
     "set_suit_mode": set_suit_mode,
     "set_energy_reserve": set_energy_reserve,
-    "collect_suit_context": collect_suit_context
+    "collect_suit_context": collect_suit_context,
 }
 
 messages = [
@@ -128,31 +142,33 @@ messages = [
 ]
 
 
-def warmup_llm () -> None:
-    
+def warmup_llm() -> None:
+
     print("Starting warmup.")
     t0 = time.perf_counter()
-    
+
     payload = {
         "model": MODEL,
-        "messages": messages + [{"role": "user",   "content": "ping"}],
+        "messages": messages + [{"role": "user", "content": "ping"}],
         "tools": TOOLS,
         "stream": False,
         "think": False,
         "keep_alive": "15m",
-        "options": {"num_predict": 1}
+        "options": {"num_predict": 1},
     }
-    
+
     response = httpx.post(OLLAMA_URL, json=payload, timeout=120)
     response.raise_for_status()
     data = response.json()
-    
+
     total_s = time.perf_counter() - t0
     time_load_s = data.get("load_duration", 0) / 1_000_000_000
     time_prompt_s = data.get("prompt_eval_duration", 0) / 1_000_000_000
     tokens_count = data.get("prompt_eval_count", 0)
-    print(f"[WARMUP] total={total_s:.2f}s (load={time_load_s:.2f}s, prefill={time_prompt_s:.2f}s, tokens={tokens_count})")
-    
+    print(
+        f"[WARMUP] total={total_s:.2f}s (load={time_load_s:.2f}s, prefill={time_prompt_s:.2f}s, tokens={tokens_count})"
+    )
+
 
 def ask_llm(messages: list[dict]) -> dict:
     payload = {
@@ -166,6 +182,7 @@ def ask_llm(messages: list[dict]) -> dict:
     response.raise_for_status()
     return response.json()["message"]
 
+
 warmup_llm()
 
 while True:
@@ -174,31 +191,29 @@ while True:
         break
     if not user_input:
         continue
-    
+
     messages.append({"role": "user", "content": user_input})
     reply = ask_llm(messages)
     messages.append(reply)
-    
+
     for call in reply.get("tool_calls", []):
         function_name = call["function"]["name"]
         function_args = call["function"]["arguments"]
-        
+
         if function_name not in FUNCTIONS:
             result = f"[ERROR] Unknown tool: {function_name}. Available: {', '.join(FUNCTIONS)}"
         else:
             try:
                 result = FUNCTIONS[function_name](**function_args)
-            except Exception as e: # noqa: BLE001
+            except Exception as e:  # noqa: BLE001
                 result = f"[ERROR] Exception while calling {function_name} ({function_args}): {e}"
-                
+
         messages.append({"role": "tool", "tool_name": function_name, "content": result})
         print(f"[TOOL] {function_name}({function_args}) -> {result}")
-        
+
     if reply.get("tool_calls"):
         reply = ask_llm(messages)
         messages.append(reply)
-    
+
     print(f"System: {reply.get('content', '')}")
     print(f"[STATE] {', '.join(f'{k}={v}' for k, v in state.items())}")
-            
-    
