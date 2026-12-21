@@ -60,18 +60,6 @@ TOOLS = [
                 "required": ["percent"]
             }
         }
-    },
-    {
-        "type": "function",
-        "function": {
-            "name": "get_suit_status",
-            "description": "Returns the system state",
-            "parameters": {
-                "type": "object",
-                "properties": {},
-                "required": []
-            }
-        }
     }
 ]
 
@@ -106,13 +94,9 @@ def set_energy_reserve(percent: int) -> str:
     state["energy_reserve"] = percent
     return f"Energy reserve set to {percent}%"
 
-def get_suit_status() -> str:
-    return ", ".join(f'{k}={v}' for k, v in state.items())
-
 FUNCTIONS = {
     "set_suit_mode": set_suit_mode,
     "set_energy_reserve": set_energy_reserve,
-    "get_suit_status": get_suit_status
 }
 
 def ask_llm(messages: list[dict]) -> dict:
