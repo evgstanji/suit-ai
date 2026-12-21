@@ -182,7 +182,8 @@ def ask_llm(messages: list[dict]) -> dict:
         "tools": TOOLS,
         "stream": False,
         "think": False,
-        "keep_alive": "15m"
+        "keep_alive": "15m",
+        "options": {"temperature": 0.1}
     }
     response = httpx.post(OLLAMA_URL, json=payload, timeout=60)
     response.raise_for_status()
