@@ -63,6 +63,17 @@ TOOLS = [
                 "required": ["percent"]
             }
         }
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "collect_suit_context",
+            "description": "Returns the state of the suit",
+            "parameters": {
+                "type": "object",
+                "properties": {},
+            }
+        }
     }
 ]
 
@@ -97,14 +108,25 @@ def set_energy_reserve(percent: int) -> str:
     state["energy_reserve"] = percent
     return f"Energy reserve set to {percent}%"
 
+def collect_suit_context() -> str:
+    return f"""
+Suit mode: {state['mode']}; 
+current energy: {state['energy']} units or {state['energy'] / state['max_energy'] * 100}%; 
+energy reserve: {state['energy_reserve']}%; 
+max energy: {state['max_energy']} units;
+quite mode: {state['quiet_mode']};
+"""
+
 FUNCTIONS: dict[str, Callable[..., str]] = {
     "set_suit_mode": set_suit_mode,
     "set_energy_reserve": set_energy_reserve,
+    "collect_suit_context": collect_suit_context
 }
 
 messages = [
     {"role": "system", "content": SYSTEM_PROMPT},
 ]
+
 
 def warmup_llm () -> None:
     
