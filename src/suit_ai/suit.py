@@ -1,4 +1,5 @@
 import httpx
+import time
 
 OLLAMA_URL = "http://127.0.0.1:11434/api/chat"
 MODEL = "eriktonon/gemma4-uncensored:latest"
@@ -99,6 +100,36 @@ FUNCTIONS = {
     "set_energy_reserve": set_energy_reserve,
 }
 
+messages = [
+    {"role": "system", "content": SYSTEM_PROMPT},
+]
+
+def warmup_llm () -> None:
+    
+    print("Starting warmup.")
+    t0 = time.perf_counter()
+    
+    payload = {
+        "model": MODEL,
+        "messages": messages + [{"role": "user",   "content": "ping"}],
+        "tools": TOOLS,
+        "stream": False,
+        "think": False,
+        "keep_alive": "15m",
+        "options": {"num_predict": 1}
+    }
+    
+    response = httpx.post(OLLAMA_URL, json=payload, timeout=120)
+    response.raise_for_status()
+    data = response.json()
+    
+    total_s = time.perf_counter() - t0
+    time_load_s = data.get("load_duration", 0) / 1_000_000_000
+    time_prompt_s = data.get("prompt_eval_duration", 0) / 1_000_000_000
+    tokens_count = data.get("prompt_eval_count", 0)
+    print(f"[WARMUP] total={total_s:.2f}s (load={time_load_s:.2f}s, prefill={time_prompt_s:.2f}s, tokens={tokens_count})")
+    
+
 def ask_llm(messages: list[dict]) -> dict:
     payload = {
         "messages": messages,
@@ -111,9 +142,7 @@ def ask_llm(messages: list[dict]) -> dict:
     response.raise_for_status()
     return response.json()["message"]
 
-messages = [
-    {"role": "system", "content": SYSTEM_PROMPT},
-]
+warmup_llm()
 
 while True:
     user_input = input("\nТы(q - выход): ").strip()
