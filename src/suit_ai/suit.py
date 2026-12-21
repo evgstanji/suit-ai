@@ -1,6 +1,6 @@
 import time
 from collections.abc import Callable
-from typing import TypedDict
+from typing import Any, TypedDict
 
 import httpx
 
@@ -142,6 +142,16 @@ messages = [
 ]
 
 
+def measure_answer_time_llm(t0: float, data: Any, prefix: str="ANS") -> None:
+    total_s = time.perf_counter() - t0
+    time_load_s = data.get("load_duration", 0) / 1_000_000_000
+    time_prompt_s = data.get("prompt_eval_duration", 0) / 1_000_000_000
+    tokens_count = data.get("prompt_eval_count", 0)
+    print(
+        f"[{prefix}] Total={total_s:.2f}s (load={time_load_s:.2f}s, "
+        f"prefill={time_prompt_s:.2f}s, tokens={tokens_count})"
+    )
+
 def warmup_llm() -> None:
 
     print("Starting warmup.")
@@ -160,28 +170,24 @@ def warmup_llm() -> None:
     response = httpx.post(OLLAMA_URL, json=payload, timeout=120)
     response.raise_for_status()
     data = response.json()
-
-    total_s = time.perf_counter() - t0
-    time_load_s = data.get("load_duration", 0) / 1_000_000_000
-    time_prompt_s = data.get("prompt_eval_duration", 0) / 1_000_000_000
-    tokens_count = data.get("prompt_eval_count", 0)
-    print(
-        f"[WARMUP] total={total_s:.2f}s (load={time_load_s:.2f}s, prefill={time_prompt_s:.2f}s, tokens={tokens_count})"
-    )
-
-
+    measure_answer_time_llm(t0=t0, data=data, prefix="WARMUP")
+    
 def ask_llm(messages: list[dict]) -> dict:
+    
+    t0 = time.perf_counter()
+    
     payload = {
         "messages": messages,
         "model": MODEL,
         "tools": TOOLS,
         "stream": False,
         "think": False,
+        "keep_alive": "15m"
     }
     response = httpx.post(OLLAMA_URL, json=payload, timeout=60)
     response.raise_for_status()
+    measure_answer_time_llm(t0=t0, data=response.json())
     return response.json()["message"]
-
 
 warmup_llm()
 
