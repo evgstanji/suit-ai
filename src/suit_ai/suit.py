@@ -1,5 +1,7 @@
-import httpx
 import time
+from collections.abc import Callable
+
+import httpx
 
 OLLAMA_URL = "http://127.0.0.1:11434/api/chat"
 MODEL = "eriktonon/gemma4-uncensored:latest"
@@ -95,7 +97,7 @@ def set_energy_reserve(percent: int) -> str:
     state["energy_reserve"] = percent
     return f"Energy reserve set to {percent}%"
 
-FUNCTIONS = {
+FUNCTIONS: dict[str, Callable[..., str]] = {
     "set_suit_mode": set_suit_mode,
     "set_energy_reserve": set_energy_reserve,
 }
@@ -165,7 +167,7 @@ while True:
         else:
             try:
                 result = FUNCTIONS[function_name](**function_args)
-            except Exception as e:
+            except Exception as e: # noqa: BLE001
                 result = f"[ERROR] Exception while calling {function_name} ({function_args}): {e}"
                 
         messages.append({"role": "tool", "tool_name": function_name, "content": result})
