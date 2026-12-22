@@ -13,7 +13,7 @@ class SuitState(TypedDict):
     energy: int
     max_energy: int
     energy_reserve: int
-    quiet_mode: bool
+    quite_mode: bool
 
 
 state: SuitState = {
@@ -21,7 +21,7 @@ state: SuitState = {
     "energy": 160,
     "max_energy": 200,
     "energy_reserve": 20,
-    "quiet_mode": False,
+    "quite_mode": False,
 }
 
 SYSTEM_PROMPT = """Ты встроенный модуль ИИ для управления нанокостюмом. 
@@ -127,7 +127,7 @@ Suit mode: {state["mode"]};
 current energy: {state["energy"]} units or {state["energy"] / state["max_energy"] * 100}%; 
 energy reserve: {state["energy_reserve"]}%; 
 max energy: {state["max_energy"]} units;
-quite mode: {state["quiet_mode"]};
+quite mode: {state["quite_mode"]};
 """
 
 
