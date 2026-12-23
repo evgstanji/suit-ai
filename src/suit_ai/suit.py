@@ -4,6 +4,8 @@ from typing import Any, TypedDict
 
 import httpx
 
+from suit_ai.parse_armor import analyze_penetration
+
 OLLAMA_URL = "http://127.0.0.1:11434/api/chat"
 MODEL = "eriktonon/gemma4-uncensored:latest"
 
@@ -35,6 +37,11 @@ SYSTEM_PROMPT = """Ты встроенный модуль ИИ для управ
 В случае невозможности выполнить действие сообщи об этом коротко."""
 
 SUIT_MODES = ["ARMOR", "STRENGTH", "SPEED", "CLOAK"]
+
+ARMORED_VEHICLE_CLASSES = ["US_tank", "Asian_tank", "US_apc", 
+                            "Asian_apc", "Asian_aaa"]
+AMMO_CLASSES = ["tank125", "towmissile", "rocket", "helicoptermissile", "tank30",
+                "scargrenade", "gaussbullet"]
 
 TOOLS = [
     {
@@ -82,6 +89,35 @@ TOOLS = [
             "parameters": {
                 "type": "object",
                 "properties": {},
+            },
+        },
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "analyze_penetration",
+            "description": (
+                "Analysis of armor penetration by various types of ammunition"
+                "Соответсттвие названий: 'танк' -> Asian_tank;"
+                "'наш танк' или любое упоминание союзного танка -> US_tank;"
+                "'БТР, БМП' как и любая вариация слов близкая по смыслу к БМП -> Asian_apc;"
+                "'зенитка' -> Asian_aaa;"
+                ),
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "vehicle_class": {
+                        "type": "string",
+                        "enum": ARMORED_VEHICLE_CLASSES,
+                        "description": "Name of armored vehicle",
+                    },
+                    "distance_m": {
+                        "type": "int",
+                        "minimum": 0,
+                        "description": "Distance to vehicle",
+                    }
+                },
+                "required": ["vehicle_class"],
             },
         },
     },
@@ -135,6 +171,7 @@ FUNCTIONS: dict[str, Callable[..., str]] = {
     "set_suit_mode": set_suit_mode,
     "set_energy_reserve": set_energy_reserve,
     "collect_suit_context": collect_suit_context,
+    "analyze_penetration": analyze_penetration
 }
 
 messages = [
