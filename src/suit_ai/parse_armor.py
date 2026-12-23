@@ -7,6 +7,8 @@ from typing import TypedDict
 
 from dotenv import load_dotenv
 
+from suit_ai.glossary import get_entity_description
+
 VEHICLE_METADATA = {"class", "turretZ", "nearMiss"}
 ARMOR_PART_NAMES = {
     "hullFront": "лобовая деталь корпуса",
@@ -90,7 +92,7 @@ def analyze_penetration(vehicle_class: str, distance_m: int = 0) -> str:
         available = ", ".join(sorted(vehicles)) or "нет"
         return f"Неизвестный класс машины «{vehicle_class}». Доступные классы: {available}."
 
-    lines = [f"{vehicle_class}, дистанция {distance_m} м"]
+    lines = [f"{get_entity_description(vehicle_class)}, дистанция {distance_m} м"]
     distance_hundreds = distance_m / 100
     for ammo in ammo_list:
         penetration = max(
@@ -111,7 +113,7 @@ def analyze_penetration(vehicle_class: str, distance_m: int = 0) -> str:
 
         if ammo["damage_the_crew"] and penetrated:
             result += " (при пробитии поражает экипаж)"
-        lines.append(f"{ammo['name']} ({penetration:g} мм) — {result}")
+        lines.append(f"{get_entity_description(ammo['name'])} ({penetration:g} мм) — {result}")
 
     return "\n".join(lines)
 
