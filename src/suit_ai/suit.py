@@ -97,11 +97,14 @@ TOOLS = [
         "function": {
             "name": "analyze_penetration",
             "description": (
-                "Analysis of armor penetration by various types of ammunition"
+                "Анализ пробития брони различными боеприпасами"
                 "Соответсттвие названий: 'танк' -> Asian_tank;"
                 "'наш танк' или любое упоминание союзного танка -> US_tank;"
                 "'БТР, БМП' как и любая вариация слов близкая по смыслу к БМП -> Asian_apc;"
                 "'зенитка' -> Asian_aaa;"
+                "Если не задана дистанция используй значение по умолчанию."
+                "Если тип цели не уточнен это подразумевает азиатскую технику."
+                "Не используй системные названия для обозначения техники и боеприпасов."
                 ),
             "parameters": {
                 "type": "object",
@@ -109,12 +112,12 @@ TOOLS = [
                     "vehicle_class": {
                         "type": "string",
                         "enum": ARMORED_VEHICLE_CLASSES,
-                        "description": "Name of armored vehicle",
+                        "description": "Название техники",
                     },
                     "distance_m": {
-                        "type": "int",
+                        "type": "integer",
                         "minimum": 0,
-                        "description": "Distance to vehicle",
+                        "description": "Дистанция до цели (по умолчанию 0)",
                     }
                 },
                 "required": ["vehicle_class"],
