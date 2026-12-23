@@ -1,7 +1,7 @@
 [project]
 name = "suit-ai"
 version = "0.1.0"
-description = "Add your description here"
+description = "ИИ-помощник нанокостюма для Crysis"
 readme = "README.md"
 authors = [
     { name = "evgstanji", email = "rediss1508@gmail.com" }

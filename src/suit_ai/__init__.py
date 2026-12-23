@@ -1,2 +1,2 @@
 def main() -> None:
-    print("Hello from suit-ai!")
+    print("Модуль нанокостюма готов.")

@@ -7,11 +7,11 @@ from typing import TypedDict
 
 from dotenv import load_dotenv
 
-from suit_ai.glossary import get_entity_description
+from suit_ai.glossary import INFANTRY_AMMO, get_entity_description
 
 VEHICLE_METADATA = {"class", "turretZ", "nearMiss"}
 ARMOR_PART_NAMES = {
-    "hullFront": "лобовая деталь корпуса",
+    "hullFront": "лоб корпуса",
     "hullRoof": "крыша корпуса",
     "hullRear": "корма корпуса",
     "hullBottom": "днище корпуса",
@@ -22,9 +22,31 @@ ARMOR_PART_NAMES = {
     "turretRear": "корма башни",
 }
 
+GENITIVE = {
+    "лоб": "лба",
+    "крыша": "крыши",
+    "корма": "кормы",
+    "днище": "днища",
+    "борт": "борта",
+}
+
 
 def get_armor_part_name(key: str) -> str:
     return ARMOR_PART_NAMES.get(key, key)
+
+
+def format_zones(zones: list[str], *, genitive: bool = False) -> str:
+    """Объединить одноимённые зоны корпуса и башни."""
+    groups: dict[str, list[str]] = {}
+    for key in zones:
+        zone, _, part = get_armor_part_name(key).partition(" ")
+        groups.setdefault(zone, []).append(part)
+
+    names = []
+    for zone, parts in groups.items():
+        name = GENITIVE.get(zone, zone) if genitive else zone
+        names.append(f"{name} {' и '.join(parts)}".strip())
+    return ", ".join(names)
 
 
 class Ammo(TypedDict):
@@ -80,8 +102,16 @@ def load_armor_data() -> tuple[dict[str, dict[str, int]], list[Ammo]]:
     return vehicles, ammo_list
 
 
-def analyze_penetration(vehicle_class: str, distance_m: int = 0) -> str:
-    """Вернуть сводку пробития общих зон брони игровой машины."""
+def analyze_penetration(
+    vehicle_class: str,
+    distance_m: int = 0,
+    infantry_only: bool = True,
+    *,
+    portable_only: bool | None = None,
+) -> str:
+    """Сравнить пробитие с общими зонами брони. portable_only — синоним infantry_only."""
+    if portable_only is not None:
+        infantry_only = portable_only
 
     if distance_m < 0:
         return "Дистанция не может быть меньше 0"
@@ -95,26 +125,40 @@ def analyze_penetration(vehicle_class: str, distance_m: int = 0) -> str:
     lines = [f"{get_entity_description(vehicle_class)}, дистанция {distance_m} м"]
     distance_hundreds = distance_m / 100
     for ammo in ammo_list:
+        if infantry_only and ammo["name"] not in INFANTRY_AMMO:
+            continue
+
         penetration = max(
             0.0,
             ammo["penetration"] - ammo["penetration_drop_at_100m"] * distance_hundreds,
         )
-        penetrated = [
-            get_armor_part_name(plate)
-            for plate, thickness in plates.items()
-            if penetration >= thickness
-        ]
+        penetrated = []
+        blocked = []
+        for plate, thickness in plates.items():
+            if penetration >= thickness:
+                penetrated.append(plate)
+            else:
+                blocked.append(plate)
+
         if not penetrated:
             result = "не пробивает ни одной зоны"
-        elif len(penetrated) == len(plates):
-            result = "пробивает все зоны"
+        elif not blocked:
+            result = "пробивает всё"
+        elif len(blocked) < len(penetrated):
+            result = "пробивает всё, кроме: " + format_zones(blocked, genitive=True)
         else:
-            result = "пробивает " + ", ".join(penetrated)
+            result = "пробивает только: " + format_zones(penetrated)
 
         if ammo["damage_the_crew"] and penetrated:
             result += " (при пробитии поражает экипаж)"
-        lines.append(f"{get_entity_description(ammo['name'])} ({penetration:g} мм) — {result}")
+        lines.append(
+            f"{get_entity_description(ammo['name'])} ({penetration:g} мм) — {result}"
+        )
 
+    lines.append(
+        "Ручные гранаты, C4 и мины в таблице пробития не учитываются "
+        "(действуют по отдельной механике, в т.ч. поджог внешних баков)."
+    )
     return "\n".join(lines)
 
 
@@ -128,15 +172,24 @@ def main() -> None:
     parser.add_argument(
         "distance_m", nargs="?", type=int, default=0, help="дистанция в метрах"
     )
+    parser.add_argument(
+        "--all-ammo", action="store_true", help="включить вооружение техники"
+    )
     args = parser.parse_args()
 
     try:
-        if args.vehicle_class is not None:
-            print(analyze_penetration(args.vehicle_class, args.distance_m))
-        else:
+        if args.vehicle_class is None:
             vehicles, _ = load_armor_data()
-            for vehicle_class in vehicles:
-                print(analyze_penetration(vehicle_class, args.distance_m))
+            vehicle_classes = list(vehicles)
+        else:
+            vehicle_classes = [args.vehicle_class]
+
+        for vehicle_class in vehicle_classes:
+            print(
+                analyze_penetration(
+                    vehicle_class, args.distance_m, infantry_only=not args.all_ammo
+                )
+            )
     except (RuntimeError, FileNotFoundError) as error:
         parser.error(str(error))
 
