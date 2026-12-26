@@ -5,7 +5,10 @@ from typing import Any, TypedDict
 
 import httpx
 
-from suit_ai.parse_armor import analyze_penetration
+if __package__:
+    from .parse_armor import analyze_penetration
+else:
+    from parse_armor import analyze_penetration
 
 OLLAMA_URL = "http://127.0.0.1:11434/api/chat"
 MODEL = "eriktonon/gemma4-uncensored:latest"

@@ -7,7 +7,10 @@ from typing import TypedDict
 
 from dotenv import load_dotenv
 
-from suit_ai.glossary import INFANTRY_AMMO, get_entity_description
+if __package__:
+    from .glossary import INFANTRY_AMMO, get_entity_description
+else:
+    from glossary import INFANTRY_AMMO, get_entity_description
 
 VEHICLE_METADATA = {"class", "turretZ", "nearMiss"}
 ARMOR_PART_NAMES = {

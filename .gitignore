@@ -38,3 +38,10 @@ models/
 *.bin
 
 Scripts
+
+# Local notes and generated experiment outputs
+/experiments/notes/text.txt
+/experiments/rescue_live/panel-status.txt
+/experiments/rescue_live/*-[0-9]*.json
+/experiments/village/runs/
+/experiments/village/results/
