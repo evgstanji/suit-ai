@@ -1,0 +1,1310 @@
+{
+  "sha256": "752d35771781c90b68023d4664f4017f2fb9cc2ad126ef7da264918d1dfe17f5",
+  "classes": {
+    "Asian_ltv": 5,
+    "Asian_tank": 2,
+    "CustomAmmoPickup": 52,
+    "DSG1": 2,
+    "FY71": 11,
+    "Grunt": 216,
+    "LAW": 11,
+    "Mine": 244,
+    "MissionObjective": 16,
+    "SCAR": 1,
+    "ShiTen": 17,
+    "SpawnPoint": 7
+  },
+  "refs": {
+    "First_Jeep": {
+      "class": "Asian_ltv",
+      "xyz": [
+        1115.2,
+        1074.1,
+        109.9
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Vehicles.Land.Asian_LTV"
+    },
+    "Village_tank_1": {
+      "class": "Asian_tank",
+      "xyz": [
+        1224.7,
+        1718.3,
+        107.2
+      ],
+      "layer": "AB2_Before_Village",
+      "archetype": "Vehicles.Land.Asian_Tank_Close"
+    },
+    "LAW10": {
+      "class": "LAW",
+      "xyz": [
+        1266.3,
+        1606.4,
+        106.4
+      ],
+      "layer": "AB3_Inside_Village"
+    },
+    "Ammo/Multiple.bullet1": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1324.7,
+        1532.3,
+        105.9
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_60"
+    },
+    "Ammo/Cache.fy71_bullets_1": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1266.9,
+        1607.3,
+        106.3
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_120"
+    },
+    "Ammo/Multiple.bullet7": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1118.1,
+        672.5,
+        114.7
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_60"
+    },
+    "Weapons\\Rifles.FY1": {
+      "class": "FY71",
+      "xyz": [
+        1123.9,
+        665.7,
+        114.1
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Weapons\\Rifles.FY71"
+    },
+    "Ammo/Single_or_Clip.sniperbullet1": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1270.5,
+        1612.4,
+        109.6
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Clip.sniper_bullets_10"
+    },
+    "LAW13": {
+      "class": "LAW",
+      "xyz": [
+        1084.9,
+        1256.6,
+        116.4
+      ],
+      "layer": "AB1_Costal_Road"
+    },
+    "SpawnPoint7": {
+      "class": "SpawnPoint",
+      "xyz": [
+        1431.5,
+        1696.7,
+        132.8
+      ],
+      "layer": "AB1_Costal_Road"
+    },
+    "Radiostation_Jeep": {
+      "class": "Asian_ltv",
+      "xyz": [
+        1306.3,
+        1536.8,
+        105.0
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Vehicles.Land.Asian_LTV"
+    },
+    "Ammo/Multiple.explosivegrenade4": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1228.8,
+        1295.0,
+        154.9
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_60"
+    },
+    "Ammo/Multiple.explosivegrenade18": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1269.1,
+        1612.5,
+        108.7
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.explosivegrenades_5"
+    },
+    "Land.Asian_4wd1": {
+      "class": "Asian_ltv",
+      "xyz": [
+        1252.5,
+        1586.3,
+        104.7
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Vehicles.Land.Asian_LTV"
+    },
+    "mg6": {
+      "class": "ShiTen",
+      "xyz": [
+        1203.5,
+        1529.1,
+        106.7
+      ],
+      "layer": "AB3_Inside_Village"
+    },
+    "Ammo/Cache.fy71_bullets_3": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1266.8,
+        1608.0,
+        105.9
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_120"
+    },
+    "Destroy_Tank_2": {
+      "class": "MissionObjective",
+      "xyz": [
+        1209.5,
+        1759.0,
+        113.2
+      ],
+      "layer": "AB3_Inside_Village",
+      "goal": "Village.Objective_91"
+    },
+    "mg13": {
+      "class": "ShiTen",
+      "xyz": [
+        1333.6,
+        1654.7,
+        106.5
+      ],
+      "layer": "AB3_Inside_Village"
+    },
+    "Weapons\\Explosives.flashbang2": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1235.2,
+        1629.3,
+        105.9
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Weapons\\Explosives.flashbang"
+    },
+    "Weapons\\Rifles.SCAR_FR1": {
+      "class": "SCAR",
+      "xyz": [
+        1157.7,
+        578.1,
+        123.3
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Weapons\\Rifles.SCAR_RS"
+    },
+    "First_Jeep_2": {
+      "class": "Grunt",
+      "xyz": [
+        1114.6,
+        1071.4,
+        109.9
+      ],
+      "layer": "AB2_Before_Village",
+      "archetype": "Asian_new.Cover\\Camp.Light_Rifle"
+    },
+    "First_Jeep_1": {
+      "class": "Grunt",
+      "xyz": [
+        1118.0,
+        1073.9,
+        109.9
+      ],
+      "layer": "AB2_Before_Village",
+      "archetype": "Asian_new.Cover\\Camp.Light_Pistol"
+    },
+    "Ammo/Cache.fy71_bullets_2": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1266.7,
+        1607.4,
+        106.3
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_120"
+    },
+    "ShiTen2": {
+      "class": "ShiTen",
+      "xyz": [
+        1094.0,
+        1250.5,
+        115.4
+      ],
+      "layer": "AB1_Costal_Road"
+    },
+    "Weapons\\Explosives.flashbang5": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1235.1,
+        1554.3,
+        105.9
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.flashbangs_3"
+    },
+    "Ammo/Multiple.explosivegrenade14": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1236.1,
+        1555.9,
+        105.9
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.pistol_bullets_60_do_not_use"
+    },
+    "vehicles.civilian_SUV10": {
+      "class": "Asian_ltv",
+      "xyz": [
+        1133.5,
+        768.8,
+        110.4
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Vehicles.Land.Asian_LTV"
+    },
+    "Ammo/Single_or_Clip.flashbang2": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1324.2,
+        1532.6,
+        107.0
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Weapons\\Explosives.flashbang"
+    },
+    "mg3": {
+      "class": "ShiTen",
+      "xyz": [
+        1184.8,
+        1595.9,
+        104.1
+      ],
+      "layer": "AB3_Inside_Village"
+    },
+    "Ammo/Single_or_Clip.flashbang1": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1324.2,
+        1532.5,
+        107.0
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Weapons\\Explosives.flashbang"
+    },
+    "Radiostation": {
+      "class": "MissionObjective",
+      "xyz": [
+        1225.5,
+        1276.5,
+        154.0
+      ],
+      "layer": "AB3_Inside_Village",
+      "goal": "Village.Objective_01"
+    },
+    "Townhall": {
+      "class": "MissionObjective",
+      "xyz": [
+        1262.9,
+        1603.8,
+        108.9
+      ],
+      "layer": "AB3_Inside_Village",
+      "goal": "Village.Objective_02"
+    },
+    "Weapons\\Explosives.flashbang6": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1235.0,
+        1554.7,
+        105.9
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.smokegrenades_5"
+    },
+    "Films": {
+      "class": "MissionObjective",
+      "xyz": [
+        1281.9,
+        1558.5,
+        105.9
+      ],
+      "layer": "AB3_Inside_Village",
+      "goal": "Village.Objective_03"
+    },
+    "Ammo/Multiple.explosivegrenade21": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1199.7,
+        1611.9,
+        104.8
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.explosivegrenades_5"
+    },
+    "Weapons\\Explosives.explosivegrenade6": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1323.3,
+        1533.0,
+        107.0
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Weapons\\Explosives.explosivegrenade"
+    },
+    "Ammo/Multiple.explosivegrenade7": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1085.8,
+        1257.2,
+        115.7
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_60"
+    },
+    "Ammo/Multiple.lightbullet2": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1323.1,
+        1533.0,
+        107.0
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.flashbangs_3"
+    },
+    "Ammo/Multiple.explosivegrenade13": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1235.5,
+        1556.0,
+        105.9
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.pistol_bullets_60_do_not_use"
+    },
+    "FY7": {
+      "class": "FY71",
+      "xyz": [
+        1230.1,
+        1284.6,
+        155.2
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Weapons\\Rifles.FY71_AS"
+    },
+    "Ammo/Single_or_Clip.sniperbullet2": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1270.7,
+        1612.4,
+        109.6
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Clip.sniper_bullets_10"
+    },
+    "FY6": {
+      "class": "FY71",
+      "xyz": [
+        1230.6,
+        1285.9,
+        155.8
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Weapons\\Rifles.FY71_AS"
+    },
+    "Ammo/Multiple.explosivegrenade31": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1238.4,
+        1552.4,
+        105.9
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_120"
+    },
+    "Ammo/Multiple.explosivegrenade6": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1085.3,
+        1257.8,
+        115.3
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_60"
+    },
+    "Weapons\\Rifles.DSG1_AS1": {
+      "class": "DSG1",
+      "xyz": [
+        1227.3,
+        1292.1,
+        155.2
+      ],
+      "layer": "AB4_Road_to_Rescue_Mission",
+      "archetype": "Pickups.Weapons\\Rifles.DSG1_AS"
+    },
+    "Ammo/Multiple.explosivegrenade22": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1200.1,
+        1611.9,
+        104.8
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_60"
+    },
+    "SpawnPoint5": {
+      "class": "SpawnPoint",
+      "xyz": [
+        1287.2,
+        1394.1,
+        105.5
+      ],
+      "layer": "AB1_Costal_Road"
+    },
+    "Start_Objective": {
+      "class": "MissionObjective",
+      "xyz": [
+        1118.5,
+        667.4,
+        116.1
+      ],
+      "layer": "AB1_Costal_Road",
+      "goal": "Village.Objective_03"
+    },
+    "mg10": {
+      "class": "ShiTen",
+      "xyz": [
+        1234.6,
+        1548.2,
+        111.8
+      ],
+      "layer": "AB3_Inside_Village"
+    },
+    "mg4": {
+      "class": "ShiTen",
+      "xyz": [
+        1257.0,
+        1514.7,
+        107.1
+      ],
+      "layer": "AB3_Inside_Village"
+    },
+    "Ammo/Multiple.explosivegrenade3": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1229.2,
+        1295.3,
+        155.7
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_60"
+    },
+    "Ammo/Clip.scar_bullets_2": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1157.9,
+        578.1,
+        123.3
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Clip.scar_bullets_40"
+    },
+    "Ammo/Multiple.explosivegrenade12": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1238.8,
+        1552.0,
+        105.3
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_120"
+    },
+    "Ammo/Multiple.explosivegrenade17": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1236.9,
+        1556.0,
+        105.5
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.shotgun_shells_18"
+    },
+    "Ammo/Multiple.explosivegrenade8": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1085.9,
+        1256.7,
+        115.7
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_60"
+    },
+    "LAW3": {
+      "class": "LAW",
+      "xyz": [
+        1238.3,
+        1553.3,
+        106.0
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Weapons\\Heavy.LAW"
+    },
+    "FY3": {
+      "class": "FY71",
+      "xyz": [
+        1324.5,
+        1533.0,
+        107.0
+      ],
+      "layer": "AB3_Inside_Village"
+    },
+    "LAW4": {
+      "class": "LAW",
+      "xyz": [
+        1237.9,
+        1552.6,
+        106.0
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Weapons\\Heavy.LAW"
+    },
+    "FY4": {
+      "class": "FY71",
+      "xyz": [
+        1230.7,
+        1285.1,
+        155.8
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Weapons\\Rifles.FY71"
+    },
+    "Next_Mission_Barnes": {
+      "class": "MissionObjective",
+      "xyz": [
+        1908.9,
+        1959.9,
+        158.3
+      ],
+      "layer": "AB4_Road_to_Rescue_Mission",
+      "goal": "Village.Objective_13"
+    },
+    "mg11": {
+      "class": "ShiTen",
+      "xyz": [
+        1246.3,
+        1547.1,
+        111.8
+      ],
+      "layer": "AB3_Inside_Village"
+    },
+    "mg9": {
+      "class": "ShiTen",
+      "xyz": [
+        1251.3,
+        1557.1,
+        111.8
+      ],
+      "layer": "AB3_Inside_Village"
+    },
+    "Ammo/Multiple.explosivegrenade30": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1230.8,
+        1286.4,
+        155.8
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_60"
+    },
+    "Ammo/Multiple.bullet2": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1324.7,
+        1532.6,
+        106.9
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_60"
+    },
+    "Weapons\\Explosives.explosivegrenade8": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1234.5,
+        1629.0,
+        105.0
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Weapons\\Explosives.explosivegrenade"
+    },
+    "SpawnPoint3": {
+      "class": "SpawnPoint",
+      "xyz": [
+        1204.5,
+        1177.7,
+        139.7
+      ],
+      "layer": "AB1_Costal_Road"
+    },
+    "Radiostation#5309": {
+      "class": "MissionObjective",
+      "xyz": [
+        1227.4,
+        1287.5,
+        155.8
+      ],
+      "layer": "AB3_Inside_Village",
+      "goal": "Village.Objective_04a"
+    },
+    "LAW2": {
+      "class": "LAW",
+      "xyz": [
+        1227.7,
+        1292.2,
+        154.9
+      ],
+      "layer": "AB1_Costal_Road"
+    },
+    "FY5": {
+      "class": "FY71",
+      "xyz": [
+        1230.6,
+        1285.4,
+        155.8
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Weapons\\Rifles.FY71"
+    },
+    "First_Objective": {
+      "class": "MissionObjective",
+      "xyz": [
+        1272.4,
+        1600.9,
+        114.5
+      ],
+      "layer": "AB1_Costal_Road",
+      "goal": "Village.Objective_04"
+    },
+    "Scientist": {
+      "class": "MissionObjective",
+      "xyz": [
+        1239.4,
+        1561.3,
+        108.7
+      ],
+      "layer": "AB3_Inside_Village",
+      "goal": "Village.Objective_06"
+    },
+    "LAW5": {
+      "class": "LAW",
+      "xyz": [
+        1238.2,
+        1552.5,
+        106.0
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Weapons\\Heavy.LAW"
+    },
+    "Next_Mission": {
+      "class": "MissionObjective",
+      "xyz": [
+        1938.0,
+        1962.0,
+        154.0
+      ],
+      "layer": "AB4_Road_to_Rescue_Mission",
+      "goal": "Village.Objective_13"
+    },
+    "ShiTen4": {
+      "class": "ShiTen",
+      "xyz": [
+        1086.5,
+        690.8,
+        114.3
+      ],
+      "layer": "AB1_Costal_Road"
+    },
+    "mg2": {
+      "class": "ShiTen",
+      "xyz": [
+        1185.2,
+        1585.6,
+        104.6
+      ],
+      "layer": "AB3_Inside_Village"
+    },
+    "mg1": {
+      "class": "ShiTen",
+      "xyz": [
+        1309.4,
+        1498.1,
+        106.1
+      ],
+      "layer": "AB3_Inside_Village"
+    },
+    "FY9": {
+      "class": "FY71",
+      "xyz": [
+        1234.0,
+        1629.3,
+        104.8
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Weapons\\Rifles.FY71_AS"
+    },
+    "Met_Barnes": {
+      "class": "MissionObjective",
+      "xyz": [
+        1627.3,
+        1589.1,
+        162.1
+      ],
+      "layer": "AB3_Inside_Village",
+      "goal": "Village.Objective_09a"
+    },
+    "Ammo/Multiple.shotgunshell2": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1322.8,
+        1534.0,
+        106.9
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.shotgun_shells_18"
+    },
+    "Ammo/Multiple.explosivegrenade23": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1201.3,
+        1612.5,
+        104.8
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_60"
+    },
+    "LAW12": {
+      "class": "LAW",
+      "xyz": [
+        1200.8,
+        1611.7,
+        104.9
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Weapons\\Heavy.LAW"
+    },
+    "mg12": {
+      "class": "ShiTen",
+      "xyz": [
+        1245.7,
+        1668.1,
+        106.1
+      ],
+      "layer": "AB3_Inside_Village"
+    },
+    "Destroy_Tank_ALL": {
+      "class": "MissionObjective",
+      "xyz": [
+        1232.9,
+        1740.5,
+        113.2
+      ],
+      "layer": "AB3_Inside_Village",
+      "goal": "Village.Objective_07"
+    },
+    "Ammo/Multiple.explosivegrenade5": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1087.3,
+        1256.5,
+        115.5
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Cache.explosivegrenades_5"
+    },
+    "Ammo/Multiple.explosivegrenade33": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1226.7,
+        1288.0,
+        155.8
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_60"
+    },
+    "SpawnPoint2": {
+      "class": "SpawnPoint",
+      "xyz": [
+        1134.0,
+        1056.6,
+        109.8
+      ],
+      "layer": "AB1_Costal_Road"
+    },
+    "SpawnPoint6": {
+      "class": "SpawnPoint",
+      "xyz": [
+        1352.1,
+        1664.5,
+        106.3
+      ],
+      "layer": "AB1_Costal_Road"
+    },
+    "Rescue_Barnes": {
+      "class": "MissionObjective",
+      "xyz": [
+        1627.5,
+        1589.0,
+        162.0
+      ],
+      "layer": "AB3_Inside_Village",
+      "goal": "Village.Objective_11"
+    },
+    "First_Jeep_3": {
+      "class": "Grunt",
+      "xyz": [
+        1113.0,
+        1073.0,
+        109.9
+      ],
+      "layer": "AB2_Before_Village",
+      "archetype": "Asian_new.Cover\\Camp.Light_Rifle"
+    },
+    "Ammo/Cache.smokegrenades_1": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1084.4,
+        1256.8,
+        116.3
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Cache.smokegrenades_5"
+    },
+    "Ammo/Single_or_Clip.sniperbullet3": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1270.8,
+        1612.4,
+        109.6
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Clip.sniper_bullets_10"
+    },
+    "ShiTen3": {
+      "class": "ShiTen",
+      "xyz": [
+        1094.7,
+        700.3,
+        114.1
+      ],
+      "layer": "AB1_Costal_Road"
+    },
+    "Ammo/Multiple.bullet6": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1117.8,
+        672.4,
+        114.6
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_60"
+    },
+    "mg8": {
+      "class": "ShiTen",
+      "xyz": [
+        1234.6,
+        1564.1,
+        111.8
+      ],
+      "layer": "AB3_Inside_Village"
+    },
+    "Ammo/Multiple.shotgunshell3": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1270.2,
+        1609.0,
+        109.2
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.shotgun_shells_18"
+    },
+    "LAW7": {
+      "class": "LAW",
+      "xyz": [
+        1323.5,
+        1534.7,
+        105.9
+      ],
+      "layer": "AB3_Inside_Village"
+    },
+    "Ammo/Multiple.explosivegrenade16": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1237.7,
+        1555.5,
+        105.3
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.shotgun_shells_18"
+    },
+    "Weapons\\Explosives.explosivegrenade7": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1323.2,
+        1532.9,
+        107.0
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Weapons\\Explosives.explosivegrenade"
+    },
+    "mg5": {
+      "class": "ShiTen",
+      "xyz": [
+        1355.7,
+        1513.7,
+        107.2
+      ],
+      "layer": "AB3_Inside_Village"
+    },
+    "Ammo/Cache.bullets1": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1115.9,
+        665.8,
+        114.6
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_60"
+    },
+    "LAW11": {
+      "class": "LAW",
+      "xyz": [
+        1201.0,
+        1612.0,
+        104.9
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Weapons\\Heavy.LAW"
+    },
+    "Ammo/Multiple.explosivegrenade9": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1235.1,
+        1562.6,
+        111.2
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.explosivegrenades_5"
+    },
+    "Ammo/Multiple.shotgunshell1": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1322.9,
+        1534.4,
+        106.9
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.shotgun_shells_18"
+    },
+    "ShiTen1": {
+      "class": "ShiTen",
+      "xyz": [
+        1102.9,
+        1250.9,
+        114.9
+      ],
+      "layer": "AB1_Costal_Road"
+    },
+    "Ammo/Multiple.explosivegrenade1": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1230.8,
+        1293.9,
+        155.8
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Cache.explosivegrenades_5"
+    },
+    "LAW1": {
+      "class": "LAW",
+      "xyz": [
+        1086.7,
+        1255.8,
+        115.4
+      ],
+      "layer": "AB1_Costal_Road"
+    },
+    "Ammo/Multiple.explosivegrenade10": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1237.9,
+        1553.0,
+        105.9
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.explosivegrenades_5"
+    },
+    "FY11": {
+      "class": "FY71",
+      "xyz": [
+        1227.0,
+        1288.3,
+        155.8
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Weapons\\Rifles.FY71_AS"
+    },
+    "Ammo/Multiple.bullet3": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1235.1,
+        1563.0,
+        111.2
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_60"
+    },
+    "Ammo/Multiple.explosivegrenade2": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1229.4,
+        1295.2,
+        155.7
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_60"
+    },
+    "SpawnPoint1": {
+      "class": "SpawnPoint",
+      "xyz": [
+        1158.3,
+        575.9,
+        123.4
+      ],
+      "layer": "AB1_Costal_Road"
+    },
+    "Ammo/Multiple.bullet5": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1117.4,
+        672.3,
+        114.6
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Cache.fy71_bullets_60"
+    },
+    "mg7": {
+      "class": "ShiTen",
+      "xyz": [
+        1323.6,
+        1501.7,
+        106.1
+      ],
+      "layer": "AB3_Inside_Village"
+    },
+    "Destroy_Tank_1": {
+      "class": "MissionObjective",
+      "xyz": [
+        1220.5,
+        1749.8,
+        109.1
+      ],
+      "layer": "AB3_Inside_Village",
+      "goal": "Village.Objective_90"
+    },
+    "School_Objective": {
+      "class": "MissionObjective",
+      "xyz": [
+        1238.8,
+        1561.0,
+        114.5
+      ],
+      "layer": "AB1_Costal_Road",
+      "goal": ""
+    },
+    "SpawnPoint4": {
+      "class": "SpawnPoint",
+      "xyz": [
+        1117.7,
+        1402.2,
+        106.3
+      ],
+      "layer": "AB1_Costal_Road"
+    },
+    "Ammo/Multiple.lightbullet1": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1323.5,
+        1532.9,
+        107.0
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.pistol_bullets_60_do_not_use"
+    },
+    "Sniper_1": {
+      "class": "Grunt",
+      "xyz": [
+        1141.7,
+        1076.5,
+        122.3
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Asian_new.Special\\Sniper.Sniper_AssaultScope"
+    },
+    "Weapons\\Rifles.FY2": {
+      "class": "FY71",
+      "xyz": [
+        1118.9,
+        662.7,
+        114.1
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Weapons\\Rifles.FY71"
+    },
+    "Ammo/Multiple.explosivegrenade15": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1237.6,
+        1556.0,
+        105.9
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Ammo/Cache.shotgun_shells_18"
+    },
+    "FY8": {
+      "class": "FY71",
+      "xyz": [
+        1234.0,
+        1628.7,
+        104.8
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Weapons\\Rifles.FY71_AS"
+    },
+    "Village_tank_2": {
+      "class": "Asian_tank",
+      "xyz": [
+        1313.9,
+        1691.0,
+        104.8
+      ],
+      "layer": "AB2_Before_Village",
+      "archetype": "Vehicles.Land.Asian_Tank_Close"
+    },
+    "Ammo/Clip.scar_bullets_1": {
+      "class": "CustomAmmoPickup",
+      "xyz": [
+        1157.9,
+        577.7,
+        123.4
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Ammo/Clip.scar_bullets_40"
+    },
+    "Land.US_ltv2": {
+      "class": "Asian_ltv",
+      "xyz": [
+        1332.0,
+        1628.3,
+        105.5
+      ],
+      "layer": "AB2_Before_Village",
+      "archetype": "Vehicles.Land.Asian_LTV"
+    },
+    "Evacuation_Point": {
+      "class": "MissionObjective",
+      "xyz": [
+        1441.7,
+        1715.6,
+        139.9
+      ],
+      "layer": "AB3_Inside_Village",
+      "goal": "Village.Objective_09"
+    },
+    "DSG1": {
+      "class": "DSG1",
+      "xyz": [
+        1269.9,
+        1612.4,
+        109.6
+      ],
+      "layer": "AB3_Inside_Village",
+      "archetype": "Pickups.Weapons\\Rifles.DSG1"
+    },
+    "FY10": {
+      "class": "FY71",
+      "xyz": [
+        1234.3,
+        1628.4,
+        104.8
+      ],
+      "layer": "AB1_Costal_Road",
+      "archetype": "Pickups.Weapons\\Rifles.FY71"
+    },
+    "LAW9": {
+      "class": "LAW",
+      "xyz": [
+        1266.7,
+        1606.2,
+        106.4
+      ],
+      "layer": "AB3_Inside_Village"
+    }
+  },
+  "rules": {
+    "FY71": {
+      "damage": 130.0,
+      "damage_drop_min_distance": 20.0,
+      "damage_drop_per_meter": 0.5
+    },
+    "FY71+silencer": {
+      "damage": 130.0,
+      "damage_drop_min_distance": 10.0,
+      "damage_drop_per_meter": 1.2
+    },
+    "SCAR": {
+      "damage": 120.0,
+      "damage_drop_min_distance": 50.0,
+      "damage_drop_per_meter": 0.1
+    },
+    "SCAR+silencer": {
+      "damage": 120.0,
+      "damage_drop_min_distance": 20.0,
+      "damage_drop_per_meter": 0.6
+    }
+  },
+  "objectives": {
+    "Objective_01": "@Village_Goal_Rescue_Hostages_02",
+    "Objective_03": "@Village_Task_Comms_Trailer",
+    "Objective_04": "@Village_Task_Find_Hostage_Village",
+    "Objective_04a": "@Village_Task_Radar_Dish",
+    "Objective_06": "@Village_Task_Find_Hostage_School",
+    "Objective_07": "@Village_Task_Destoy_Tanks",
+    "Objective_09": "@Village_Task_Meet_With_Barnes",
+    "Objective_09a": "@Village_Task_Meet_With_Barnes_02",
+    "Objective_10": "@Village_Goal_Rescue_Hostages_03",
+    "Objective_11": "@Village_Task_Rescue_Barnes",
+    "Objective_12": "@Village_Goal_Rescue_Hostages_04",
+    "Objective_13": "@Village_Task_Proceed_To_Cave"
+  },
+  "sniper_pack": [
+    "DSG1",
+    "SOCOM",
+    "AssaultScope",
+    "AISmokeGrenades"
+  ]
+}

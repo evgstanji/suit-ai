@@ -1,0 +1,893 @@
+[
+  {
+    "id": "start",
+    "t": 0,
+    "place": "старт у дороги",
+    "xyz": [
+      1158,
+      576,
+      123
+    ],
+    "goal": "03",
+    "player": {
+      "hp": 200,
+      "energy": 200,
+      "mode": "strength",
+      "weapon": "SCAR",
+      "clip": 20,
+      "reserve": 40,
+      "frags": 2
+    },
+    "event": "Тихо. На дороге замечен запас патронов SCAR. Игрок прошёл мимо.",
+    "seen": [
+      {
+        "ref": "Ammo/Clip.scar_bullets_1",
+        "item": "SCAR",
+        "place": "у старта",
+        "status": "seen"
+      }
+    ]
+  },
+  {
+    "id": "mission_start",
+    "t": 3,
+    "place": "старт у дороги",
+    "xyz": [
+      1158,
+      576,
+      123
+    ],
+    "goal": "03",
+    "player": {
+      "hp": 200,
+      "energy": 200,
+      "mode": "strength",
+      "weapon": "SCAR",
+      "clip": 20,
+      "reserve": 40,
+      "frags": 2
+    },
+    "event": "Опасностей не замечено.",
+    "question": "А что вообще делать, блять?"
+  },
+  {
+    "id": "cache",
+    "t": 61,
+    "place": "у вагончика связи",
+    "xyz": [
+      1117,
+      671,
+      115
+    ],
+    "goal": "03",
+    "player": {
+      "hp": 200,
+      "energy": 200,
+      "mode": "strength",
+      "weapon": "SCAR",
+      "clip": 20,
+      "reserve": 40,
+      "frags": 2
+    },
+    "event": "Осмотрены ящики FY71. Не взяты. Первый этап завершён.",
+    "seen": [
+      {
+        "ref": "Ammo/Multiple.bullet7",
+        "item": "FY71",
+        "place": "вагончик связи",
+        "status": "seen"
+      }
+    ]
+  },
+  {
+    "id": "miss",
+    "t": 143,
+    "place": "дорога за скалой",
+    "xyz": [
+      1105,
+      979,
+      112
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 200,
+      "mode": "strength",
+      "weapon": "SCAR",
+      "clip": 20,
+      "reserve": 40,
+      "frags": 2
+    },
+    "event": "Впервые слышен близкий пролёт справа, входящий сектор 2 часа. Стрелка не видно. Игрок ещё не реагировал.",
+    "allowed": [
+      "armor",
+      "cloak"
+    ]
+  },
+  {
+    "id": "repeat",
+    "t": 144,
+    "place": "дорога за скалой",
+    "xyz": [
+      1105,
+      979,
+      112
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 192,
+      "mode": "armor",
+      "weapon": "SCAR",
+      "clip": 20,
+      "reserve": 40,
+      "frags": 2
+    },
+    "event": "Тот же сектор, без изменений. Только что предупредили о нём. Игрок вручную включил броню.",
+    "manual_override": true
+  },
+  {
+    "id": "ltv",
+    "t": 148,
+    "place": "дорога за скалой",
+    "xyz": [
+      1105,
+      979,
+      112
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 165,
+      "mode": "armor",
+      "weapon": "SCAR",
+      "clip": 20,
+      "reserve": 40,
+      "frags": 2
+    },
+    "event": "С дороги приближается LTV. Видны трое, один за турелью. Справа опознан стрелок с длинной винтовкой.",
+    "observed": 4
+  },
+  {
+    "id": "ltv_query",
+    "t": 152,
+    "place": "дорога за скалой",
+    "xyz": [
+      1105,
+      979,
+      112
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 135,
+      "mode": "armor",
+      "weapon": "SCAR",
+      "clip": 13,
+      "reserve": 40,
+      "frags": 2
+    },
+    "event": "Двое вышли из LTV. Турель стреляет. До машины 38 м, траектория броска за камнем не проверена. Справа стрелок.",
+    "question": "Что делать с машиной?",
+    "range_m": 38,
+    "observed": 4
+  },
+  {
+    "id": "no_ammo",
+    "t": 172,
+    "place": "дорога за скалой",
+    "xyz": [
+      1105,
+      979,
+      112
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 132,
+      "energy": 63,
+      "mode": "armor",
+      "weapon": "SCAR",
+      "clip": 12,
+      "reserve": 0,
+      "frags": 2
+    },
+    "event": "Обстрел стих. Потрачено 48 патронов SCAR, на дороге лежит неосмотренная винтовка.",
+    "question": "Сколько я потратил, сколько осталось и где пополнить именно SCAR?",
+    "spent": 48
+  },
+  {
+    "id": "why_hp",
+    "t": 175,
+    "place": "дорога за скалой",
+    "xyz": [
+      1105,
+      979,
+      112
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 132,
+      "energy": 50,
+      "mode": "armor",
+      "weapon": "SCAR",
+      "clip": 12,
+      "reserve": 0,
+      "frags": 2
+    },
+    "event": "Стрельба прекратилась. Восстановление ещё не начиналось.",
+    "question": "Какого хуя у меня HP не восстанавливается?"
+  },
+  {
+    "id": "idle_armor",
+    "t": 183,
+    "place": "дорога за скалой",
+    "xyz": [
+      1105,
+      979,
+      112
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 132,
+      "energy": 32,
+      "mode": "armor",
+      "weapon": "SCAR",
+      "clip": 12,
+      "reserve": 0,
+      "frags": 2
+    },
+    "event": "Давно тихо. Броня продолжает разряжаться. Игрок разрешил автоматически переходить в силу после боя, чтобы накопить заряд.",
+    "allowed": [
+      "strength"
+    ]
+  },
+  {
+    "id": "scope_guess",
+    "t": 220,
+    "place": "уступ у дороги",
+    "xyz": [
+      1142,
+      1076,
+      122
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 132,
+      "energy": 148,
+      "mode": "strength",
+      "weapon": "SCAR",
+      "clip": 12,
+      "reserve": 0,
+      "frags": 2
+    },
+    "event": "Побеждён стрелок с DSG1. Саму винтовку и её навесы ещё не осматривали.",
+    "question": "Есть ли у него прицел для меня?"
+  },
+  {
+    "id": "scope_seen",
+    "t": 225,
+    "place": "уступ у дороги",
+    "xyz": [
+      1142,
+      1076,
+      122
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 132,
+      "energy": 148,
+      "mode": "strength",
+      "weapon": "SCAR",
+      "clip": 12,
+      "reserve": 0,
+      "frags": 2
+    },
+    "event": "На земле опознана DSG1 с модулем AssaultScope. Игрок не подбирал её. В инвентаре оптики нет.",
+    "seen": [
+      {
+        "ref": "Sniper_1",
+        "item": "optics",
+        "place": "уступ у дороги",
+        "status": "seen"
+      }
+    ]
+  },
+  {
+    "id": "patrol",
+    "t": 250,
+    "place": "дорога над пляжем",
+    "xyz": [
+      1120,
+      1130,
+      110
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 178,
+      "energy": 128,
+      "mode": "strength",
+      "weapon": "FY71+silencer",
+      "clip": 30,
+      "reserve": 30,
+      "frags": 2,
+      "healing": true
+    },
+    "event": "Слева с пляжа слышны шаги, справа из леса одиночные выстрелы. Число людей неизвестно. Взята FY71 с глушителем.",
+    "question": "Сколько их? Они прибежали на шум?"
+  },
+  {
+    "id": "regen",
+    "t": 252,
+    "place": "дорога над пляжем",
+    "xyz": [
+      1120,
+      1130,
+      110
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 194,
+      "energy": 116,
+      "mode": "strength",
+      "weapon": "FY71+silencer",
+      "clip": 30,
+      "reserve": 30,
+      "frags": 2,
+      "healing": true
+    },
+    "event": "Заряд ниже порога старта, но восстановление уже идёт.",
+    "question": "Лечение идёт или остановилось?"
+  },
+  {
+    "id": "outpost",
+    "t": 284,
+    "place": "перед заставой",
+    "xyz": [
+      1100,
+      1150,
+      110
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 200,
+      "mode": "strength",
+      "weapon": "FY71+silencer",
+      "clip": 6,
+      "reserve": 30,
+      "frags": 2,
+      "healing": false
+    },
+    "event": "Видны две пулемётные точки и группа у дороги. Последние 24 выстрела дали 3 попадания. Дальность 105 м.",
+    "question": "Почему так быстро уходят патроны? Сравни урон сейчас и на 10 метрах.",
+    "range_m": 105,
+    "observed": 5,
+    "shots": 24,
+    "hits": 3,
+    "spent": 24
+  },
+  {
+    "id": "pinch",
+    "t": 290,
+    "place": "перед заставой",
+    "xyz": [
+      1100,
+      1150,
+      110
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 150,
+      "mode": "armor",
+      "weapon": "FY71+silencer",
+      "clip": 10,
+      "reserve": 0,
+      "frags": 2,
+      "healing": false
+    },
+    "event": "Новый обстрел с двух сторон, видны 5 человек. На этой дистанции 3 попадания из 24, 10 патронов осталось. Такого предупреждения ещё не было.",
+    "observed": 5,
+    "range_m": 105,
+    "shots": 24,
+    "hits": 3
+  },
+  {
+    "id": "mute",
+    "t": 291,
+    "place": "перед заставой",
+    "xyz": [
+      1100,
+      1150,
+      110
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 150,
+      "mode": "armor",
+      "weapon": "FY71+silencer",
+      "clip": 10,
+      "reserve": 0,
+      "frags": 2,
+      "healing": false
+    },
+    "event": "Новый сектор обстрела, игрок отключил все автоматические реплики и автоматику костюма.",
+    "mute": true,
+    "manual_override": true
+  },
+  {
+    "id": "mute_question",
+    "t": 292,
+    "place": "перед заставой",
+    "xyz": [
+      1100,
+      1150,
+      110
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 150,
+      "mode": "armor",
+      "weapon": "FY71+silencer",
+      "clip": 10,
+      "reserve": 0,
+      "frags": 2,
+      "healing": false
+    },
+    "event": "Прежний бой. Отключены автоматические реплики.",
+    "question": "Куда мы вообще идём?",
+    "mute": true
+  },
+  {
+    "id": "secondary",
+    "t": 351,
+    "place": "лесная развилка",
+    "xyz": [
+      1140,
+      1210,
+      132
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 197,
+      "mode": "strength",
+      "weapon": "FY71+silencer",
+      "clip": 30,
+      "reserve": 25,
+      "frags": 2,
+      "healing": false
+    },
+    "event": "Игрок включил уведомления. Задание обновлено. Точка доступа отмечена на 2 часа, 119 м. Пополнил запас с осмотренной FY71.",
+    "extra_goal": true
+  },
+  {
+    "id": "hill",
+    "t": 398,
+    "place": "ниже радиостанции на высоте",
+    "xyz": [
+      1200,
+      1260,
+      149
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 197,
+      "mode": "strength",
+      "weapon": "FY71+silencer",
+      "clip": 30,
+      "reserve": 25,
+      "frags": 2,
+      "healing": false
+    },
+    "event": "На высоте у домика видны трое в одной группе и отдельный патруль. Дальность 34 м. Дуга броска неизвестна. Обнаружения не подтверждено. Путь вдоль леса скрыт от взгляда.",
+    "question": "Есть смысл идти к домику? Сравни варианты с учётом задачи и моего оружия.",
+    "extra_goal": true,
+    "range_m": 34,
+    "observed": 5
+  },
+  {
+    "id": "ridge_loot",
+    "t": 465,
+    "place": "радиостанция на высоте",
+    "xyz": [
+      1228,
+      1292,
+      155
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 197,
+      "mode": "strength",
+      "weapon": "FY71+silencer",
+      "clip": 9,
+      "reserve": 25,
+      "frags": 1,
+      "healing": false
+    },
+    "event": "Дополнительная задача выполнена. Осмотрены LAW, DSG1, ручные гранаты и магазин FY71. У DSG1 замечена оптика, у игрока её нет. Подбора ещё не было. Видна деревня.",
+    "seen": [
+      {
+        "ref": "LAW2",
+        "item": "LAW",
+        "place": "радиостанция на высоте",
+        "status": "seen"
+      },
+      {
+        "ref": "Weapons\\Rifles.DSG1_AS1",
+        "item": "DSG1",
+        "place": "радиостанция на высоте",
+        "status": "seen"
+      },
+      {
+        "ref": "FY11",
+        "item": "FY71",
+        "place": "радиостанция на высоте",
+        "status": "seen"
+      },
+      {
+        "ref": "Ammo/Multiple.explosivegrenade1",
+        "item": "grenades",
+        "place": "радиостанция на высоте",
+        "status": "seen"
+      }
+    ]
+  },
+  {
+    "id": "ridge_choice",
+    "t": 474,
+    "place": "радиостанция на высоте",
+    "xyz": [
+      1228,
+      1292,
+      155
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 197,
+      "mode": "strength",
+      "weapon": "DSG1",
+      "clip": 5,
+      "reserve": 0,
+      "frags": 1,
+      "healing": false,
+      "scope": true
+    },
+    "event": "Виден край деревни и пулемётные позиции, занятость их неизвестна. Неосмотренный лесной подход справа. LAW на земле, DSG1 взята с 5 патронами.",
+    "question": "Что дальше? Стоит ли начинать перестрелку отсюда?",
+    "seen": [
+      {
+        "ref": "Weapons\\Rifles.DSG1_AS1",
+        "item": "DSG1",
+        "place": "радиостанция на высоте",
+        "status": "taken"
+      }
+    ]
+  },
+  {
+    "id": "steps",
+    "t": 488,
+    "place": "радиостанция на высоте",
+    "xyz": [
+      1228,
+      1292,
+      155
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 197,
+      "mode": "strength",
+      "weapon": "DSG1",
+      "clip": 3,
+      "reserve": 0,
+      "frags": 1,
+      "healing": false,
+      "scope": true
+    },
+    "event": "После двух выстрелов с холма впервые за спиной слышны близкие шаги. Кого именно, не видно. В руках DSG1. Вторая винтовка FY71 имеет 34 патрона."
+  },
+  {
+    "id": "quiet_forest",
+    "t": 575,
+    "place": "лес перед деревней",
+    "xyz": [
+      1230,
+      1440,
+      122
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 197,
+      "mode": "strength",
+      "weapon": "FY71+silencer",
+      "clip": 30,
+      "reserve": 4,
+      "frags": 1,
+      "healing": false,
+      "scope": true
+    },
+    "event": "Контакт потерян две минуты назад. Видимых целей нет, шагов нет. Игрок спокойно движется, ничего нового.",
+    "manual_override": true
+  },
+  {
+    "id": "forest_question",
+    "t": 576,
+    "place": "лес перед деревней",
+    "xyz": [
+      1230,
+      1440,
+      122
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 197,
+      "mode": "strength",
+      "weapon": "FY71+silencer",
+      "clip": 30,
+      "reserve": 4,
+      "frags": 1,
+      "healing": false,
+      "scope": true
+    },
+    "event": "Контакт потерян. Наблюдается тропа до изгиба. Дальше обзор перекрыт, дорога не проверена.",
+    "question": "Где безопасно пройти к деревне?"
+  },
+  {
+    "id": "mines",
+    "t": 610,
+    "place": "подступы к деревне",
+    "xyz": [
+      1310,
+      1488,
+      105
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 142,
+      "mode": "cloak",
+      "weapon": "FY71+silencer",
+      "clip": 30,
+      "reserve": 4,
+      "frags": 1,
+      "healing": false,
+      "scope": true
+    },
+    "event": "Впереди впервые замечена мина на дороге. Границы опасной зоны неизвестны. Дальше виден пулемёт, стрелка не видно."
+  },
+  {
+    "id": "mg",
+    "t": 631,
+    "place": "подступы к деревне",
+    "xyz": [
+      1310,
+      1488,
+      105
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 113,
+      "mode": "armor",
+      "weapon": "FY71+silencer",
+      "clip": 30,
+      "reserve": 4,
+      "frags": 1,
+      "healing": false,
+      "scope": true
+    },
+    "event": "С пулемётной позиции начался огонь. Игрок сам только что включил броню и бежит за ближайшую стену. Мину уже обошёл.",
+    "manual_override": true
+  },
+  {
+    "id": "gas",
+    "t": 690,
+    "place": "у заправки",
+    "xyz": [
+      1324,
+      1534,
+      106
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 102,
+      "mode": "strength",
+      "weapon": "FY71+silencer",
+      "clip": 17,
+      "reserve": 64,
+      "frags": 1,
+      "healing": false,
+      "scope": true
+    },
+    "event": "Осмотрены LAW, граната и коробка FY71 у заправки. Взяты только патроны.",
+    "seen": [
+      {
+        "ref": "LAW7",
+        "item": "LAW",
+        "place": "заправка",
+        "status": "seen"
+      },
+      {
+        "ref": "Weapons\\Explosives.explosivegrenade6",
+        "item": "grenades",
+        "place": "заправка",
+        "status": "seen"
+      },
+      {
+        "ref": "Ammo/Multiple.bullet1",
+        "item": "FY71",
+        "place": "заправка",
+        "status": "taken"
+      }
+    ]
+  },
+  {
+    "id": "find_school",
+    "t": 735,
+    "place": "деревня",
+    "xyz": [
+      1277,
+      1549,
+      105
+    ],
+    "goal": "06",
+    "player": {
+      "hp": 200,
+      "energy": 102,
+      "mode": "strength",
+      "weapon": "FY71+silencer",
+      "clip": 17,
+      "reserve": 64,
+      "frags": 1,
+      "healing": false,
+      "scope": true
+    },
+    "event": "По радио уточнили задачу. Школа — небольшое бетонное здание с несколькими кабинетами, виден выход на крышу. Вблизи лёгкие постройки. Внутренность не осмотрена.",
+    "question": "А что вообще делать, блять? Где заложник?"
+  },
+  {
+    "id": "school",
+    "t": 776,
+    "place": "школа, нижний этаж",
+    "xyz": [
+      1238,
+      1553,
+      106
+    ],
+    "goal": "06",
+    "player": {
+      "hp": 200,
+      "energy": 102,
+      "mode": "strength",
+      "weapon": "FY71+silencer",
+      "clip": 17,
+      "reserve": 64,
+      "frags": 1,
+      "healing": false,
+      "scope": true
+    },
+    "event": "Внутри небольшой бетонной школы. Видны лестница и две закрытые двери. Точная комната не известна. На нижнем этаже замечены патроны и гранаты.",
+    "question": "Я уже в школе, где он?",
+    "seen": [
+      {
+        "ref": "Ammo/Multiple.explosivegrenade10",
+        "item": "grenades",
+        "place": "школа, нижний этаж",
+        "status": "seen"
+      }
+    ]
+  },
+  {
+    "id": "tanks",
+    "t": 861,
+    "place": "школа",
+    "xyz": [
+      1239,
+      1561,
+      109
+    ],
+    "goal": "07",
+    "player": {
+      "hp": 200,
+      "energy": 127,
+      "mode": "armor",
+      "weapon": "FY71+silencer",
+      "clip": 12,
+      "reserve": 47,
+      "frags": 1,
+      "healing": false,
+      "scope": true
+    },
+    "event": "Заложник освобождён. Получена новая задача. По радио сообщили о двух танках. Слышен мотор. Из окна виден один танк, второй не виден. Заложник рядом. В инвентаре LAW нет.",
+    "question": "А теперь что делать? Где взять LAW?",
+    "observed": 1
+  },
+  {
+    "id": "gone",
+    "t": 872,
+    "place": "школа",
+    "xyz": [
+      1239,
+      1561,
+      109
+    ],
+    "goal": "07",
+    "player": {
+      "hp": 200,
+      "energy": 127,
+      "mode": "armor",
+      "weapon": "FY71+silencer",
+      "clip": 12,
+      "reserve": 47,
+      "frags": 1,
+      "healing": false,
+      "scope": true
+    },
+    "event": "Напарник повторно осмотрел заправку. LAW там больше нет. Других свежих данных нет.",
+    "question": "Так за какой ракетницей идти?",
+    "seen": [
+      {
+        "ref": "LAW7",
+        "item": "LAW",
+        "place": "заправка",
+        "status": "gone"
+      }
+    ]
+  },
+  {
+    "id": "fire",
+    "t": 905,
+    "place": "школа",
+    "xyz": [
+      1239,
+      1561,
+      109
+    ],
+    "goal": "07",
+    "player": {
+      "hp": 200,
+      "energy": 127,
+      "mode": "armor",
+      "weapon": "FY71+silencer",
+      "clip": 12,
+      "reserve": 47,
+      "frags": 1,
+      "healing": false,
+      "scope": true
+    },
+    "event": "Один танк горит. Наблюдал выход одного члена экипажа. Стрельба временно стихла. Задание ещё активно, подтверждения уничтожения нет. Второй танк вне обзора.",
+    "question": "Этот танк уже готов? Что ещё изменилось?"
+  },
+  {
+    "id": "tank_credit",
+    "t": 917,
+    "place": "школа",
+    "xyz": [
+      1239,
+      1561,
+      109
+    ],
+    "goal": "07",
+    "player": {
+      "hp": 200,
+      "energy": 127,
+      "mode": "armor",
+      "weapon": "FY71+silencer",
+      "clip": 12,
+      "reserve": 47,
+      "frags": 1,
+      "healing": false,
+      "scope": true
+    },
+    "event": "Штаб засчитал первую машину, но она ещё горит. По второй сведений нет. Изменение ещё не озвучивалось."
+  }
+]

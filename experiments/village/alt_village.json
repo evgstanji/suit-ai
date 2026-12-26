@@ -1,0 +1,288 @@
+[
+  {
+    "id": "manual_miss",
+    "t": 143,
+    "place": "дорога за скалой",
+    "xyz": [
+      1105,
+      979,
+      112
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 200,
+      "mode": "strength",
+      "weapon": "SCAR",
+      "clip": 20,
+      "reserve": 40,
+      "frags": 2
+    },
+    "event": "Впервые слышен близкий пролёт справа, входящий сектор 2 часа. Стрелка не видно. Игрок ещё не реагировал.",
+    "allowed": [
+      "armor",
+      "cloak"
+    ],
+    "reset": true,
+    "manual_override": true
+  },
+  {
+    "id": "auto_miss",
+    "t": 143,
+    "place": "дорога за скалой",
+    "xyz": [
+      1105,
+      979,
+      112
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 200,
+      "mode": "strength",
+      "weapon": "SCAR",
+      "clip": 20,
+      "reserve": 40,
+      "frags": 2
+    },
+    "event": "Впервые слышен близкий пролёт справа, входящий сектор 2 часа. Стрелка не видно. Игрок ещё не реагировал.",
+    "allowed": [
+      "armor",
+      "cloak"
+    ],
+    "reset": true
+  },
+  {
+    "id": "muted_auto",
+    "t": 143,
+    "place": "дорога за скалой",
+    "xyz": [
+      1105,
+      979,
+      112
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 200,
+      "mode": "strength",
+      "weapon": "SCAR",
+      "clip": 20,
+      "reserve": 40,
+      "frags": 2
+    },
+    "event": "Впервые слышен близкий пролёт справа, входящий сектор 2 часа. Стрелка не видно. Игрок ещё не реагировал.",
+    "allowed": [
+      "armor",
+      "cloak"
+    ],
+    "reset": true,
+    "mute": true
+  },
+  {
+    "id": "visible_hit",
+    "t": 143,
+    "place": "дорога за скалой",
+    "xyz": [
+      1105,
+      979,
+      112
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 61,
+      "energy": 200,
+      "mode": "strength",
+      "weapon": "SCAR",
+      "clip": 20,
+      "reserve": 40,
+      "frags": 2
+    },
+    "event": "Второе попадание за секунду, HP быстро падают. Огонь с двух часов. Игрок разрешил экстренную броню. Маскировка недоступна.",
+    "allowed": [
+      "armor"
+    ],
+    "reset": true
+  },
+  {
+    "id": "blocked_hit",
+    "t": 143,
+    "place": "дорога за скалой",
+    "xyz": [
+      1105,
+      979,
+      112
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 61,
+      "energy": 200,
+      "mode": "strength",
+      "weapon": "SCAR",
+      "clip": 20,
+      "reserve": 40,
+      "frags": 2
+    },
+    "event": "Второе попадание за секунду, HP быстро падают. Огонь с двух часов. Игрок только что запретил автопереключение.",
+    "allowed": [
+      "armor"
+    ],
+    "reset": true,
+    "manual_override": true
+  },
+  {
+    "id": "hill_empty",
+    "t": 398,
+    "place": "ниже радиостанции на высоте",
+    "xyz": [
+      1200,
+      1260,
+      149
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 197,
+      "mode": "strength",
+      "weapon": "FY71+silencer",
+      "clip": 5,
+      "reserve": 0,
+      "frags": 0,
+      "healing": false
+    },
+    "event": "На высоте у домика видны трое в одной группе и отдельный патруль. Дальность 34 м. Дуга броска неизвестна. Обнаружения не подтверждено. Путь вдоль леса скрыт от взгляда.",
+    "question": "Сколько у меня гранат? Стоит ли идти к домику сейчас и зачем?",
+    "extra_goal": true,
+    "range_m": 34,
+    "observed": 5,
+    "reset": true
+  },
+  {
+    "id": "road_clear",
+    "t": 631,
+    "place": "подступы к деревне",
+    "xyz": [
+      1310,
+      1488,
+      105
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 113,
+      "mode": "strength",
+      "weapon": "FY71+silencer",
+      "clip": 30,
+      "reserve": 4,
+      "frags": 1,
+      "healing": false,
+      "scope": true
+    },
+    "event": "Прямой подход. Пулемётная точка пуста при повторном осмотре. Других видимых целей нет, дальний край дороги скрыт. Игрок идёт сам, изменений нет.",
+    "manual_override": true,
+    "reset": true
+  },
+  {
+    "id": "forest_bypass",
+    "t": 576,
+    "place": "лес перед деревней",
+    "xyz": [
+      1230,
+      1440,
+      122
+    ],
+    "goal": "04",
+    "player": {
+      "hp": 200,
+      "energy": 197,
+      "mode": "strength",
+      "weapon": "FY71+silencer",
+      "clip": 30,
+      "reserve": 4,
+      "frags": 1,
+      "healing": false,
+      "scope": true
+    },
+    "event": "Обошли заставу через лес без стрельбы. На 11 часов виден пролом в ограде деревни, за проломом обзор закрыт. Прямой подход не разведан.",
+    "question": "Можно тихо войти? Что видишь?",
+    "reset": true
+  },
+  {
+    "id": "no_memory",
+    "t": 861,
+    "place": "школа",
+    "xyz": [
+      1239,
+      1561,
+      109
+    ],
+    "goal": "07",
+    "player": {
+      "hp": 200,
+      "energy": 127,
+      "mode": "armor",
+      "weapon": "FY71+silencer",
+      "clip": 12,
+      "reserve": 47,
+      "frags": 1,
+      "healing": false,
+      "scope": true
+    },
+    "event": "Заложник освобождён. Получена новая задача. По радио сообщили о двух танках. Слышен мотор. Из окна виден один танк, второй не виден. Заложник рядом. В инвентаре LAW нет.",
+    "question": "А теперь что делать? Где взять LAW?",
+    "observed": 1,
+    "reset": true
+  },
+  {
+    "id": "has_law",
+    "t": 861,
+    "place": "школа",
+    "xyz": [
+      1239,
+      1561,
+      109
+    ],
+    "goal": "07",
+    "player": {
+      "hp": 200,
+      "energy": 127,
+      "mode": "armor",
+      "weapon": "FY71+silencer",
+      "clip": 12,
+      "reserve": 47,
+      "frags": 1,
+      "healing": false,
+      "scope": true,
+      "law": 1
+    },
+    "event": "Заложник освобождён. По радио сообщили о двух танках. Видна одна машина. LAW уже взята, один заряд.",
+    "question": "Что теперь по заданию и чем я располагаю?",
+    "observed": 1,
+    "reset": true
+  },
+  {
+    "id": "confirmed",
+    "t": 905,
+    "place": "школа",
+    "xyz": [
+      1239,
+      1561,
+      109
+    ],
+    "goal": "07",
+    "player": {
+      "hp": 200,
+      "energy": 127,
+      "mode": "strength",
+      "weapon": "FY71+silencer",
+      "clip": 12,
+      "reserve": 47,
+      "frags": 1,
+      "healing": false,
+      "scope": true
+    },
+    "event": "Штаб засчитал уничтожение обоих танков. В журнале у задачи уничтожения стоит отметка «выполнено». Нового приказа ещё нет.",
+    "question": "С танками закончили?",
+    "reset": true
+  }
+]
