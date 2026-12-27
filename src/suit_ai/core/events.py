@@ -62,7 +62,7 @@ class BaseGameEvent(BaseModel):
     sequence_number: int = Field(ge=0)
 
     @property
-    def get_event_id(self) -> str:
+    def event_id(self) -> str:
         """Уникальный идентификатор (id) игрового события"""
         return f"{self.world_instance_id}:{self.sequence_number}"
 
