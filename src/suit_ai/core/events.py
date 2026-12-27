@@ -114,10 +114,6 @@ class SuitModeChangedEvent(BaseGameEvent):
 
 class CheckpointLoadedEvent(BaseGameEvent):
     event_type: Literal["world.checkpoint_loaded"] = "world.checkpoint_loaded"
-
-    # Предыдущий уникальный id экземпляра игрового мира
-    world_instance_id_previous: Identifier | None
-
     checkpoint_id: Identifier
     map_area: str | None
 
